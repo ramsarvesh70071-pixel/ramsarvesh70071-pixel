@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="310" viewBox="0 0 560 310">
+<defs>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a855f7"/><stop offset=".55" stop-color="#22d3ee"/><stop offset="1" stop-color="#d946ef"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace}</style>
+<rect x="1.5" y="1.5" width="557" height="307" rx="16" fill="#0b0720" stroke="url(#bd)" stroke-width="1.4"/>
+<rect x="1.5" y="1.5" width="557" height="307" rx="16" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-dasharray="170 1740" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="0" to="-1910" dur="6s" repeatCount="indefinite"/></rect>
+<rect x="1.5" y="1.5" width="557" height="38" rx="16" fill="#a855f7" fill-opacity=".14"/>
+<circle cx="26" cy="21" r="5" fill="#ff5f56"/><circle cx="46" cy="21" r="5" fill="#ffbd2e"/><circle cx="66" cy="21" r="5" fill="#27c93f"/>
+<text x="88" y="26" font-size="13" fill="#c4b5fd">~/system/modules.lst</text>
+<text x="28" y="74" font-size="20" font-weight="800" fill="url(#tg)" filter="url(#glow)" letter-spacing="2">LOADED_MODULES</text>
+<rect x="28" y="100" width="76" height="28" rx="14" fill="#a855f7" fill-opacity=".14" stroke="#a855f7" stroke-opacity=".8"/><text x="66" y="119" font-size="13" text-anchor="middle" fill="#fff">Python</text>
+<rect x="114" y="100" width="67" height="28" rx="14" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".8"/><text x="147" y="119" font-size="13" text-anchor="middle" fill="#fff">React</text>
+<rect x="191" y="100" width="84" height="28" rx="14" fill="#a855f7" fill-opacity=".14" stroke="#a855f7" stroke-opacity=".8"/><text x="233" y="119" font-size="13" text-anchor="middle" fill="#fff">Node.js</text>
+<rect x="285" y="100" width="84" height="28" rx="14" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".8"/><text x="327" y="119" font-size="13" text-anchor="middle" fill="#fff">Express</text>
+<rect x="379" y="100" width="84" height="28" rx="14" fill="#a855f7" fill-opacity=".14" stroke="#a855f7" stroke-opacity=".8"/><text x="421" y="119" font-size="13" text-anchor="middle" fill="#fff">MongoDB</text>
+<rect x="28" y="140" width="101" height="28" rx="14" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".8"/><text x="79" y="159" font-size="13" text-anchor="middle" fill="#fff">LangChain</text>
+<rect x="139" y="140" width="101" height="28" rx="14" fill="#a855f7" fill-opacity=".14" stroke="#a855f7" stroke-opacity=".8"/><text x="190" y="159" font-size="13" text-anchor="middle" fill="#fff">LangGraph</text>
+<rect x="251" y="140" width="50" height="28" rx="14" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".8"/><text x="276" y="159" font-size="13" text-anchor="middle" fill="#fff">RAG</text>
+<rect x="311" y="140" width="101" height="28" rx="14" fill="#a855f7" fill-opacity=".14" stroke="#a855f7" stroke-opacity=".8"/><text x="361" y="159" font-size="13" text-anchor="middle" fill="#fff">AI Agents</text>
+<rect x="422" y="140" width="76" height="28" rx="14" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".8"/><text x="460" y="159" font-size="13" text-anchor="middle" fill="#fff">Gemini</text>
+<rect x="28" y="180" width="76" height="28" rx="14" fill="#a855f7" fill-opacity=".14" stroke="#a855f7" stroke-opacity=".8"/><text x="66" y="199" font-size="13" text-anchor="middle" fill="#fff">OpenAI</text>
+<rect x="114" y="180" width="84" height="28" rx="14" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".8"/><text x="156" y="199" font-size="13" text-anchor="middle" fill="#fff">Android</text>
+<rect x="208" y="180" width="93" height="28" rx="14" fill="#a855f7" fill-opacity=".14" stroke="#a855f7" stroke-opacity=".8"/><text x="254" y="199" font-size="13" text-anchor="middle" fill="#fff">Firebase</text>
+<rect x="311" y="180" width="110" height="28" rx="14" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".8"/><text x="366" y="199" font-size="13" text-anchor="middle" fill="#fff">TypeScript</text>
+<rect x="431" y="180" width="93" height="28" rx="14" fill="#a855f7" fill-opacity=".14" stroke="#a855f7" stroke-opacity=".8"/><text x="477" y="199" font-size="13" text-anchor="middle" fill="#fff">Tailwind</text>
+<text x="30" y="288" font-size="13" fill="#c4b5fd">$ lsmod | wc -l  <tspan fill="#22d3ee">→ 15+ modules active</tspan></text>
+</svg>

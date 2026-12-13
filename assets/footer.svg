@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<defs>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a855f7"/><stop offset=".55" stop-color="#22d3ee"/><stop offset="1" stop-color="#d946ef"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace}</style>
+<defs><linearGradient id="fbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07040f" stop-opacity="0"/><stop offset="1" stop-color="#a855f7" stop-opacity=".35"/></linearGradient><clipPath id="rr"><rect width="1200" height="220" rx="18"/></clipPath></defs>
+<g clip-path="url(#rr)"><rect width="1200" height="220" fill="#07040f"/><rect width="1200" height="220" fill="url(#fbg)"/>
+<path d="M0 150 Q150 124 300 150 T600 150 Q750 124 900 150 T1200 150 Q1350 124 1500 150 T1800 150" fill="none" stroke="#a855f7" stroke-width="2" opacity=".7" filter="url(#glow)"><animateTransform attributeName="transform" type="translate" values="0,0;-300,0;0,0" dur="7s" repeatCount="indefinite"/></path>
+<path d="M0 164 Q150 144 300 164 T600 164 Q750 144 900 164 T1200 164 Q1350 144 1500 164 T1800 164" fill="none" stroke="#22d3ee" stroke-width="2" opacity=".7" filter="url(#glow)"><animateTransform attributeName="transform" type="translate" values="0,0;-300,0;0,0" dur="9s" repeatCount="indefinite"/></path>
+<path d="M0 178 Q150 164 300 178 T600 178 Q750 164 900 178 T1200 178 Q1350 164 1500 178 T1800 178" fill="none" stroke="#d946ef" stroke-width="2" opacity=".7" filter="url(#glow)"><animateTransform attributeName="transform" type="translate" values="0,0;-300,0;0,0" dur="11s" repeatCount="indefinite"/></path>
+<circle cx="533" cy="30" r="3" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="4.0s" repeatCount="indefinite"/></circle>
+<circle cx="1095" cy="9" r="2" fill="#22d3ee"><animate attributeName="opacity" values=".2;1;.2" dur="3.9s" repeatCount="indefinite"/></circle>
+<circle cx="331" cy="15" r="2" fill="#a855f7"><animate attributeName="opacity" values=".2;1;.2" dur="4.6s" repeatCount="indefinite"/></circle>
+<circle cx="789" cy="42" r="1.5" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="453" cy="34" r="2" fill="#22d3ee"><animate attributeName="opacity" values=".2;1;.2" dur="4.7s" repeatCount="indefinite"/></circle>
+<circle cx="807" cy="18" r="1.5" fill="#22d3ee"><animate attributeName="opacity" values=".2;1;.2" dur="3.9s" repeatCount="indefinite"/></circle>
+<circle cx="921" cy="16" r="1.5" fill="#22d3ee"><animate attributeName="opacity" values=".2;1;.2" dur="4.9s" repeatCount="indefinite"/></circle>
+<circle cx="20" cy="21" r="1.5" fill="#22d3ee"><animate attributeName="opacity" values=".2;1;.2" dur="4.6s" repeatCount="indefinite"/></circle>
+<circle cx="602" cy="28" r="1.5" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="4.6s" repeatCount="indefinite"/></circle>
+<circle cx="429" cy="19" r="3" fill="#22d3ee"><animate attributeName="opacity" values=".2;1;.2" dur="4.9s" repeatCount="indefinite"/></circle>
+<circle cx="794" cy="27" r="1.5" fill="#a855f7"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></circle>
+<circle cx="308" cy="24" r="1.5" fill="#a855f7"><animate attributeName="opacity" values=".2;1;.2" dur="2.9s" repeatCount="indefinite"/></circle>
+<circle cx="16" cy="46" r="3" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="3.0s" repeatCount="indefinite"/></circle>
+<circle cx="644" cy="30" r="2" fill="#a855f7"><animate attributeName="opacity" values=".2;1;.2" dur="4.1s" repeatCount="indefinite"/></circle>
+<circle cx="388" cy="38" r="2" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="534" cy="9" r="3" fill="#a855f7"><animate attributeName="opacity" values=".2;1;.2" dur="4.5s" repeatCount="indefinite"/></circle>
+<circle cx="47" cy="43" r="2" fill="#a855f7"><animate attributeName="opacity" values=".2;1;.2" dur="3.1s" repeatCount="indefinite"/></circle>
+<circle cx="28" cy="36" r="1.5" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="412" cy="15" r="1.5" fill="#a855f7"><animate attributeName="opacity" values=".2;1;.2" dur="3.0s" repeatCount="indefinite"/></circle>
+<circle cx="736" cy="41" r="2" fill="#a855f7"><animate attributeName="opacity" values=".2;1;.2" dur="2.3s" repeatCount="indefinite"/></circle>
+<circle cx="762" cy="26" r="1.5" fill="#a855f7"><animate attributeName="opacity" values=".2;1;.2" dur="4.8s" repeatCount="indefinite"/></circle>
+<circle cx="196" cy="21" r="2" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="3.8s" repeatCount="indefinite"/></circle>
+<circle cx="313" cy="29" r="2" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="3.6s" repeatCount="indefinite"/></circle>
+<circle cx="649" cy="28" r="2" fill="#22d3ee"><animate attributeName="opacity" values=".2;1;.2" dur="4.4s" repeatCount="indefinite"/></circle>
+<circle cx="314" cy="27" r="2" fill="#22d3ee"><animate attributeName="opacity" values=".2;1;.2" dur="4.2s" repeatCount="indefinite"/></circle>
+<circle cx="175" cy="46" r="3" fill="#a855f7"><animate attributeName="opacity" values=".2;1;.2" dur="2.1s" repeatCount="indefinite"/></circle>
+<text x="600" y="78" font-size="30" font-weight="800" text-anchor="middle" fill="url(#tg)" filter="url(#glow2)" letter-spacing="4">CODE  •  CREATE  •  INNOVATE  •  REPEAT</text>
+<text x="600" y="110" font-size="15" text-anchor="middle" fill="#c4b5fd">$ exit 0   // connection closed. see you in the next commit.</text>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="310" viewBox="0 0 560 310">
+<defs>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a855f7"/><stop offset=".55" stop-color="#22d3ee"/><stop offset="1" stop-color="#d946ef"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace}</style>
+<rect x="1.5" y="1.5" width="557" height="307" rx="16" fill="#0b0720" stroke="url(#bd)" stroke-width="1.4"/>
+<rect x="1.5" y="1.5" width="557" height="307" rx="16" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-dasharray="170 1740" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="0" to="-1910" dur="6s" repeatCount="indefinite"/></rect>
+<rect x="1.5" y="1.5" width="557" height="38" rx="16" fill="#a855f7" fill-opacity=".14"/>
+<circle cx="26" cy="21" r="5" fill="#ff5f56"/><circle cx="46" cy="21" r="5" fill="#ffbd2e"/><circle cx="66" cy="21" r="5" fill="#27c93f"/>
+<text x="88" y="26" font-size="13" fill="#c4b5fd">~/projects/rs-messenger</text>
+<text x="28" y="86" font-size="30" font-weight="800" fill="url(#tg)" filter="url(#glow)" letter-spacing="1">RS MESSENGER</text>
+<rect x="28" y="100" width="186" height="24" rx="12" fill="#a855f7" fill-opacity=".22" stroke="#a855f7"/><text x="121" y="117" font-size="12" text-anchor="middle" fill="#fff">REAL-TIME MESSAGING</text>
+<text x="30" y="152" font-size="15" fill="#e9e3ff"><tspan fill="#22d3ee">&gt; </tspan>Real-time messaging app</text>
+<text x="30" y="176" font-size="15" fill="#e9e3ff"><tspan fill="#22d3ee">&gt; </tspan>Android application</text>
+<text x="30" y="200" font-size="15" fill="#e9e3ff"><tspan fill="#22d3ee">&gt; </tspan>Firebase Cloud Messaging</text>
+<text x="30" y="224" font-size="15" fill="#e9e3ff"><tspan fill="#22d3ee">&gt; </tspan>Push notifications</text>
+<text x="30" y="248" font-size="15" fill="#e9e3ff"><tspan fill="#22d3ee">&gt; </tspan>Backend APIs</text>
+<line x1="28" y1="262" x2="532" y2="262" stroke="#a855f7" stroke-opacity=".4"/>
+<text x="30" y="288" font-size="13" fill="#c4b5fd">TECH_STACK:<tspan fill="#22d3ee"> Android • FCM • REST APIs</tspan></text>
+</svg>
